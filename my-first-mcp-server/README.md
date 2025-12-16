@@ -5,6 +5,6 @@
 - pip install mcp
 - pip install uv
 - pip install mcp[cli]
-- C:\Projects\Priyanka\Python MCP> uv init my-first-mcp-server
+- SKIP IT -oNLY REQUIRE WHEN CREATEING FROM SCRATCH C:\Projects\Priyanka\Python MCP> uv init my-first-mcp-server
 - uv run mcp install main.py
 - if any error : pip install --upgrade typer
